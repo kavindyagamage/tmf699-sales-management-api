@@ -22,6 +22,8 @@ app.get("/", (req, res) => {
 
 // TMF699 SalesLead routes
 app.use("/tmf-api/sales/v4/salesLead", salesLeadRoutes);
+app.use("/tmf-api/sales/v4//salesLead", salesLeadRoutes);
+app.use("/tmf-api/sales/v4salesLead", salesLeadRoutes);
 
 const PORT = process.env.PORT || 8081;
 
